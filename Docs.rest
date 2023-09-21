@@ -159,6 +159,6 @@ Conclusion
 
 The Lythiun library allows you to manage temporary tokens with custom expiration dates and times. You can create, verify, and renew tokens as needed for your application's security and access control requirements.
 
-For more information and updates, please refer to the [Lythiun GitHub repository](https://github.com/your-username/lythiun).
+For more information and updates, please refer to the [Lythiun GitHub repository](https://github.com/simplyYan/lythiun).
 
 Please feel free to customize and extend the library according to your specific use cases.
