@@ -42,7 +42,7 @@ You can create tokens using the `create` method. Tokens require a name, an expir
 .. code-block:: go
 
    expires := "09/20/2023[19:18]"
-   err := ly.Create("Test", expires, "My token")
+   err := ly.create("Test", expires, "My token")
    if err != nil {
        fmt.Println("Error creating token:", err)
    }
@@ -54,7 +54,7 @@ You can check if a token exists and has not expired using the `exists` method:
 
 .. code-block:: go
 
-   if ly.Exists("Test") {
+   if ly.exists("Test") {
        fmt.Println("The 'Test' token exists")
    } else {
        fmt.Println("The 'Test' token does not exist")
@@ -67,7 +67,7 @@ You can read the value of a token using the `read` method:
 
 .. code-block:: go
 
-   content, err := ly.Read("Test")
+   content, err := ly.read("Test")
    if err != nil {
        fmt.Println("Error reading token:", err)
    } else {
@@ -81,7 +81,7 @@ You can get the expiration date and time of a token using the `get` method:
 
 .. code-block:: go
 
-   expiration, err := ly.Get("Test")
+   expiration, err := ly.get("Test")
    if err != nil {
        fmt.Println("Error getting expiration of token:", err)
    } else {
@@ -95,7 +95,7 @@ You can calculate the remaining time until a token expires using the `r` method:
 
 .. code-block:: go
 
-   remainingTime, err := ly.R("Test")
+   remainingTime, err := ly.r("Test")
    if err != nil {
        fmt.Println("Error calculating remaining time:", err)
    } else {
@@ -112,7 +112,7 @@ Creating and using a Lythiun instance:
 .. code-block:: go
 
    import (
-       "github.com/your-username/lythiun"
+       "github.com/simplyYan/lythiun"
        "fmt"
    )
 
@@ -120,33 +120,33 @@ Creating and using a Lythiun instance:
        ly := lythiun.New()
 
        expires := "09/20/2023[19:18]"
-       err := ly.Create("Test", expires, "My token")
+       err := ly.create("Test", expires, "My token")
        if err != nil {
            fmt.Println("Error creating token:", err)
            return
        }
 
-       if ly.Exists("Test") {
+       if ly.exists("Test") {
            fmt.Println("The 'Test' token exists")
        } else {
            fmt.Println("The 'Test' token does not exist")
        }
 
-       content, err := ly.Read("Test")
+       content, err := ly.read("Test")
        if err != nil {
            fmt.Println("Error reading token:", err)
        } else {
            fmt.Println("Value of 'Test' token:", content)
        }
 
-       expiration, err := ly.Get("Test")
+       expiration, err := ly.get("Test")
        if err != nil {
            fmt.Println("Error getting expiration of token:", err)
        } else {
            fmt.Println("The 'Test' token expires on:", expiration)
        }
 
-       remainingTime, err := ly.R("Test")
+       remainingTime, err := ly.r("Test")
        if err != nil {
            fmt.Println("Error calculating remaining time:", err)
        } else {
